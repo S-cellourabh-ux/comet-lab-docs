@@ -1,0 +1,239 @@
+/* =========================================================
+   COMET Laboratory Docs — Custom Styles (Slic3r-Inspired)
+   ========================================================= */
+
+:root {
+  --theme-color: #1a56db;
+  --text-main: #1f2937;
+  --text-muted: #4b5563;
+  --border-light: #e5e7eb;
+  --bg-subtle: #f9fafb;
+}
+
+body {
+  color: var(--text-main);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  line-height: 1.65;
+}
+
+/* Sidebar styling */
+.sidebar {
+  background-color: #fbfcfd;
+  border-right: 1px solid var(--border-light);
+}
+
+.sidebar .app-name-link {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #111827;
+}
+
+.sidebar-nav > ul > li > p {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-top: 1.2rem;
+  margin-bottom: 0.35rem;
+}
+
+/* Main reading column */
+.markdown-section {
+  max-width: 860px;
+  padding: 2rem 2.5rem 4rem;
+}
+
+.markdown-section h1 {
+  border-bottom: 2px solid var(--border-light);
+  padding-bottom: 0.4rem;
+  margin-bottom: 1.2rem;
+}
+
+.markdown-section h2 {
+  margin-top: 2.2rem;
+  border-bottom: 1px solid var(--border-light);
+  padding-bottom: 0.25rem;
+}
+
+/* Images & captions */
+.markdown-section img {
+  display: block;
+  margin: 1rem auto;
+  border: 1px solid var(--border-light);
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  max-width: 100%;
+  height: auto;
+}
+
+.img-caption {
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-top: -0.5rem;
+  margin-bottom: 1.4rem;
+  font-style: italic;
+}
+
+/* Clean scrollable tables */
+.markdown-section table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 1.2rem 0;
+  font-size: 0.94rem;
+}
+
+.markdown-section table th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+  text-align: left;
+}
+
+.markdown-section table th,
+.markdown-section table td {
+  border: 1px solid #d1d5db;
+  padding: 0.6rem 0.8rem;
+  vertical-align: top;
+}
+
+/* ANSI Z535 / Lab Safety Callouts */
+.callout {
+  border-radius: 6px;
+  margin: 1.3rem 0;
+  overflow: hidden;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+}
+
+.callout-title {
+  padding: 0.45rem 0.9rem;
+  font-weight: 700;
+  font-size: 0.86rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.callout-body {
+  padding: 0.85rem 1rem;
+  font-size: 0.96rem;
+}
+
+.callout-body p:last-child,
+.callout-body ul:last-child {
+  margin-bottom: 0;
+}
+
+.callout-danger {
+  border-color: #d93025;
+}
+.callout-danger .callout-title {
+  background-color: #d93025;
+  color: #ffffff;
+}
+
+.callout-warning {
+  border-color: #ea580c;
+}
+.callout-warning .callout-title {
+  background-color: #f97316;
+  color: #111827;
+}
+
+.callout-caution {
+  border-color: #ca8a04;
+}
+.callout-caution .callout-title {
+  background-color: #facc15;
+  color: #111827;
+}
+
+.callout-notice {
+  border-color: #1a56db;
+}
+.callout-notice .callout-title {
+  background-color: #1a56db;
+  color: #ffffff;
+}
+
+.callout-prohibited {
+  border-color: #991b1b;
+  background-color: #fef2f2;
+}
+.callout-prohibited .callout-title {
+  background-color: #991b1b;
+  color: #ffffff;
+}
+
+/* Status badges for material compatibility tables */
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.badge-ok { background: #dcfce7; color: #166534; }
+.badge-warn { background: #fef9c3; color: #854d0e; }
+.badge-no { background: #fee2e2; color: #991b1b; }
+
+/* Machine cards on homepage */
+.machine-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.machine-card {
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 1.1rem 1.2rem;
+  background: var(--bg-subtle);
+}
+
+.machine-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .markdown-section {
+    padding: 1.2rem 1rem 3rem;
+  }
+}
+
+/* Clean Print / Save-to-PDF Styles */
+@media print {
+  .sidebar,
+  .sidebar-toggle,
+  .search,
+  .docsify-pagination-container {
+    display: none !important;
+  }
+  .content {
+    left: 0 !important;
+    position: static !important;
+    padding: 0 !important;
+  }
+  .markdown-section {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+  .callout,
+  img,
+  table {
+    break-inside: avoid;
+  }
+  h1, h2, h3 {
+    break-after: avoid;
+  }
+  .callout-title {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

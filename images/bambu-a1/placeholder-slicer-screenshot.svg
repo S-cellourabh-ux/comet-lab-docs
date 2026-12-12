@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="360" rx="8" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="44" rx="8" fill="#1f2937"/>
+  <text x="20" y="27" font-size="13" font-weight="700" fill="#ffffff">Bambu Studio — Screenshot Placeholder</text>
+  <rect x="650" y="10" width="130" height="24" rx="4" fill="#16a34a"/>
+  <text x="715" y="26" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Slice Plate</text>
+  <circle cx="634" cy="22" r="12" fill="#dc2626"/>
+  <text x="634" y="26" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">3</text>
+
+  <rect x="18" y="60" width="210" height="282" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="32" y="84" font-size="12" font-weight="700" fill="#374151">Printer: Bambu Lab A1 0.4</text>
+  <rect x="30" y="96" width="186" height="32" rx="4" fill="#eff6ff" stroke="#1a56db" stroke-width="1.5"/>
+  <text x="42" y="116" font-size="11.5" fill="#1e40af">Plate: Textured PEI Plate</text>
+  <circle cx="212" cy="98" r="12" fill="#dc2626"/>
+  <text x="212" y="102" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text>
+
+  <rect x="30" y="144" width="186" height="44" rx="4" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="42" y="162" font-size="11.5" font-weight="600" fill="#166534">Filament: Generic PLA</text>
+  <text x="42" y="179" font-size="10.5" fill="#374151">AMS Slots 1 - 4</text>
+  <circle cx="212" cy="146" r="12" fill="#dc2626"/>
+  <text x="212" y="150" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2</text>
+
+  <rect x="30" y="206" width="186" height="120" rx="4" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="42" y="228" font-size="11.5" font-weight="700" fill="#374151">Process Settings</text>
+  <text x="42" y="250" font-size="11" fill="#4b5563">• Quality: 0.20mm Standard</text>
+  <text x="42" y="270" font-size="11" fill="#4b5563">• Strength: 2 Walls / 15% Gyroid</text>
+  <text x="42" y="290" font-size="11" fill="#4b5563">• Support: Auto (if &gt;45°)</text>
+  <text x="42" y="310" font-size="11" fill="#4b5563">• Others: Brim (as needed)</text>
+
+  <rect x="246" y="60" width="536" height="282" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+  <rect x="334" y="98" width="360" height="190" rx="4" fill="#374151"/>
+  <text x="514" y="180" text-anchor="middle" font-size="15.5" font-weight="700" fill="#f9fafb">Replace With Your Real Bambu Studio Screenshot</text>
+  <text x="514" y="206" text-anchor="middle" font-size="12" fill="#d1d5db">Upload a PNG into images/bambu-a1/ and update 04-bambu-studio-guide.md</text>
+</svg>
